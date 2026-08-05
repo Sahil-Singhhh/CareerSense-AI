@@ -1,0 +1,18 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+
+# Local database & user uploads
+database/*.db
+database/*.db-journal
+uploads/*
+!uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Streamlit secrets (protect API key)
+.streamlit/secrets.toml
+
+# Virtual Environment
+venv/
+.venv/
