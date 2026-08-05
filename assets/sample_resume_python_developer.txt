@@ -1,0 +1,36 @@
+ALEXANDER MORGAN
+Email: alexander.morgan@email.com | Phone: +1 (555) 234-5678
+LinkedIn: https://linkedin.com/in/alexander-morgan | GitHub: https://github.com/alex-morgan-dev
+
+PROFESSIONAL SUMMARY
+Results-driven Python Developer with 3+ years of experience building scalable web applications, RESTful APIs, and data processing automation scripts. Proficient in Django, FastAPI, PostgreSQL, and AWS cloud deployment.
+
+TECHNICAL SKILLS
+• Programming Languages: Python, SQL, JavaScript, HTML5, CSS3, Bash
+• Frameworks: Django, FastAPI, Flask, React, Bootstrap
+• Databases: PostgreSQL, SQLite, Redis, MongoDB
+• Tools & DevOps: Git, Docker, AWS (S3, EC2), Postman, Linux, Agile/Scrum
+• Certifications: Infosys Springboard Python Developer Certification, AWS Certified Cloud Practitioner
+
+WORK EXPERIENCE
+Senior Python Developer | TechSolutions Inc. | Jan 2022 - Present
+• Designed and developed RESTful microservices using FastAPI and PostgreSQL, serving 500,000+ monthly active requests.
+• Automated ETL data ingestion pipelines using Python and Celery, reducing daily data processing time by 40%.
+• Integrated Redis caching layers to optimize query response times from 450ms to 60ms.
+• Spearheaded migration of legacy monolithic application to Docker containerized AWS ECS environment.
+
+Junior Software Engineer | CloudData Systems | Jun 2020 - Dec 2021
+• Built internal management dashboards using Django and Bootstrap, accelerating admin workflows by 25%.
+• Implemented OAuth2 user authentication and JWT token security protocols.
+• Conducted automated unit testing using PyTest, maintaining 90%+ code test coverage.
+
+ACADEMIC PROJECTS
+AI-Powered Task Scheduler Application (Python, Streamlit, SQLite)
+• Developed an intelligent task management web application with priority queues and email notification system.
+
+Real-Time Stock Portfolio Tracker (FastAPI, WebSockets, PostgreSQL)
+• Built real-time stock ticker monitoring application using yfinance API and WebSocket stream integration.
+
+EDUCATION
+Bachelor of Technology in Computer Science & Engineering (B.Tech)
+State University of Technology | 2016 - 2020 | CGPA: 8.8 / 10.0

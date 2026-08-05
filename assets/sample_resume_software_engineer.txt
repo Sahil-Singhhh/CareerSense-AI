@@ -1,0 +1,28 @@
+ROHAN MEHTA
+Email: rohan.mehta@email.com | Phone: +91 91234 56789
+LinkedIn: https://linkedin.com/in/rohan-mehta-swe | GitHub: https://github.com/rohanmehta-dev
+
+SUMMARY
+Software Engineer with strong fundamentals in Data Structures, Algorithms, Object-Oriented Programming (OOP), Java, C++, and System Design. Demonstrated experience building high-performance applications.
+
+TECHNICAL SKILLS
+• Languages: Java, C++, Python, SQL, JavaScript
+• Core CS: Data Structures & Algorithms, Object-Oriented Design, Operating Systems, Computer Networks
+• Web & Databases: Spring Boot, React, MySQL, MongoDB, Redis
+• Tools: Git, GitHub, VS Code, Linux, JIRA, Postman
+
+EXPERIENCE
+Software Engineer Intern | Innovate Softwares | Jan 2023 - Jun 2023
+• Implemented multithreaded order execution algorithms in Java, improving order processing throughput by 30%.
+• Designed RESTful APIs using Spring Boot and Hibernate ORM for inventory tracking module.
+
+EDUCATION
+B.Tech in Computer Science and Engineering
+Apex Institute of Technology | 2020 - 2024 | CGPA: 9.1 / 10.0
+
+PROJECTS
+Distributed File Sharing System (Java, Socket Programming, Multithreading)
+• Developed peer-to-peer file transfer system using custom TCP socket protocol and hash verification.
+
+Full-Stack E-Commerce Portal (React, Java Spring Boot, MySQL)
+• Built complete online store with product catalog, cart state management, and payment gateway integration.

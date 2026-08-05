@@ -1,0 +1,27 @@
+PRIYA SHARMA
+Email: priya.sharma@analytics.com | Phone: +91 98765 43210
+LinkedIn: https://linkedin.com/in/priya-sharma-data | Portfolio: https://priya-analytics.github.io
+
+SUMMARY
+Detail-oriented Data Analyst with expertise in Python, SQL, Power BI, and statistical analysis. Passionate about transforming complex datasets into actionable business intelligence insights.
+
+SKILLS
+• Programming: Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn), SQL, R
+• Data Visualization: Power BI, Tableau, Excel (Pivot Tables, VLOOKUP, DAX)
+• Databases: MySQL, PostgreSQL, BigQuery
+• Methodologies: Statistical Modeling, A/B Testing, Exploratory Data Analysis (EDA)
+• Certifications: Infosys Springboard Data Science Foundations, Google Data Analytics Professional Certificate
+
+EXPERIENCE
+Data Analyst | Retail Intelligence Pvt Ltd | Aug 2022 - Present
+• Created interactive Power BI executive dashboards tracking monthly revenue KPIs across 200+ retail outlets.
+• Performed SQL customer segmentation queries and cluster analysis, boosting campaign click-through rates by 18%.
+• Automated daily report generation scripts using Python Pandas, saving 12 manual team hours per week.
+
+EDUCATION
+Bachelor of Science in Statistics (B.Sc)
+National Institute of Technology | 2019 - 2022 | CGPA: 8.9 / 10.0
+
+PROJECTS
+Customer Churn Prediction Model (Python, Scikit-Learn, Pandas)
+• Built Logistic Regression and Random Forest models achieving 86% accuracy in identifying customer churn risks.
